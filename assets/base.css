@@ -849,3 +849,7 @@ html.lic-u :is(a[href="/support/"],a[href$="niveshsahayak.in/support/"],a[href*=
 .dm-more[open] summary{display:none}
 .dm-open{display:block;padding:9px 14px;border-top:1px dashed var(--line);font:600 .76rem/1.2 var(--mono);color:var(--soft);text-decoration:none;letter-spacing:.02em}
 .dm-open:hover{color:var(--accent)}
+/* NSBudget's help pages on help.niveshsahayak.in (pull_external.py, 11 Dec 2026): screenshots as small phone frames, and the topic before and after */
+.prose figure.shot,.prose figure.nsb-shot{margin:12px 0 16px;max-width:250px}
+.prose figure.shot img,.prose figure.nsb-shot img{display:block;width:100%;height:auto;border-radius:22px;border:6px solid #14201d;box-shadow:0 8px 24px rgb(0 0 0/.14);background:#fff}
+.prose .nsb-pager{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:28px 0 8px}.prose .nsb-pager .next{margin-left:auto}
