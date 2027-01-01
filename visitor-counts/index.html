@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to use Visitor Counts | Nivesh Sahayak Help</title>
+<meta name="description" content="Steps to set up and use Visitor Counts, the Nivesh Sahayak program that shows Cloudflare visitor figures on Windows.">
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://help.niveshsahayak.in/visitor-counts/">
+<style>
+:root{color-scheme:light dark}
+body{font:16px/1.6 "Segoe UI",system-ui,sans-serif;max-width:720px;margin:0 auto;padding:20px;overflow-wrap:anywhere}
+h1{font-size:24px}h2{font-size:18px;margin-top:28px}li{margin:6px 0}
+</style>
+</head>
+<body>
+<p><a href="/">Nivesh Sahayak Help</a></p>
+<h1>How to use Visitor Counts</h1>
+<p>It shows how many people visit your websites, using Cloudflare's free visitor counter. Open it with the <b>Visitor Counts</b> icon on your Desktop or in the Start menu.</p>
+
+<p><img src="visitor-counts.png" alt="The Visitor Counts window with sample figures" style="max-width:100%;height:auto;border:1px solid #8884;border-radius:8px" width="1180" height="780"><br><small>The picture shows made-up figures.</small></p>
+
+<h2>On a new PC</h2>
+<ol>
+<li>Wait for OneDrive to finish syncing.</li>
+<li>Open the folder <b>NiveshSahayak, Visitor Counts</b> and double-click <b>Install Visitor Counts.bat</b>.</li>
+<li>Paste your key once on that PC too.</li>
+</ol>
+
+<h2 id="key">Once only: create the read-only key</h2>
+<ol>
+<li>Open <a href="https://dash.cloudflare.com/profile/api-tokens">dash.cloudflare.com/profile/api-tokens</a> and sign in (the account you use for your Send server).</li>
+<li>Press <b>Create Token</b>.</li>
+<li>At the bottom, beside <b>Create Custom Token</b>, press <b>Get started</b>.</li>
+<li>Token name: <b>Visitor Counts</b>.</li>
+<li>Give it one permission only: <b>Account Analytics: Read</b>, for your own account.</li>
+<li>If Cloudflare shows <b>Policies</b>, keep only an <b>Account policy</b> with <b>Account Analytics Read</b>. Remove any <b>Zone policy</b> with its bin button, and untick other permissions with the pencil button.</li>
+<li>Press <b>Continue to summary</b>, then <b>Create Token</b>.</li>
+<li>Press <b>Copy</b>. Cloudflare shows the key only this once.</li>
+<li>Paste it into the Visitor Counts window and press <b>Save key</b>.</li>
+<li>If the key is ever seen by someone else, open the same Cloudflare page, press the three dots beside it and choose <b>Roll</b>. Paste the new one.</li>
+</ol>
+<p>Do not send the key to anyone, or paste it into a chat or an email. This key can only read your figures. To cancel it, delete the token on the same Cloudflare page.</p>
+
+<h2>Every time after that</h2>
+<ul>
+<li>Choose <b>Today</b>, <b>Yesterday</b>, <b>7 days</b>, <b>30 days</b> or <b>Custom</b> (pick both dates and press <b>Show</b>).</li>
+<li>Choose one website or <b>All websites</b>, and <b>All countries</b>, <b>India only</b> or <b>Leave out China</b>.</li>
+<li>The pages on the left are <b>Overview</b>, <b>Websites</b>, <b>Pages</b>, <b>Came from</b>, <b>Countries</b> and <b>Devices</b>.</li>
+<li>On a list you can search, press a column heading to sort, and <b>Copy list</b>. Double-click a website to see only that site, or a page to open it.</li>
+<li>The chart can be <b>Columns</b>, <b>Line</b>, <b>Area</b> or <b>Compare</b> (page views and visits together). <b>Share of page views</b> shows a ring by website, source, country or device.</li>
+<li>A labelled sponsor card sits at the bottom. <b>Hide</b> or untick <b>Show sponsor card</b> to remove it.</li>
+<li><b>Export Excel</b> saves every list as sheets in one workbook. <b>Export PDF</b> saves a printable report.</li>
+<li>Tick <b>Refresh every 5 minutes</b> to keep it up to date. F5 refreshes, Ctrl+E makes Excel, Ctrl+P makes the PDF.</li>
+<li>Light or dark follows your Windows setting.</li>
+</ul>
+
+<h2>More than one user</h2>
+<ol>
+<li>The person with the key opens <b>Users and key</b>, types a team password twice and presses <b>Share with this password</b>.</li>
+<li>On another PC or Windows user, open the same program folder, go to <b>Users and key</b>, type the password and press <b>Open with password</b>.</li>
+<li>Several people can use it at the same time. Each keeps their own choices.</li>
+<li><b>Stop sharing</b> removes the shared file. Anyone who already opened it keeps access until you <b>Roll</b> the key on Cloudflare.</li>
+</ol>
+
+<h2>About the numbers</h2>
+<ul>
+<li>A <b>visit</b> is someone arriving from outside the website. A <b>page view</b> is each page opened.</li>
+<li>Cloudflare estimates the figures, and ad blockers hide some visitors.</li>
+<li>The article website is counted only from 1 January 2027.</li>
+<li>Your own visits are counted too.</li>
+</ul>
+
+<h2>If something goes wrong</h2>
+<ul>
+<li><b>Cloudflare did not accept the key:</b> create a new one with the steps above and paste it.</li>
+<li><b>Could not get the figures:</b> check the internet, then press <b>Refresh</b>.</li>
+<li>The saved key works only on the PC and Windows user that saved it.</li>
+</ul>
+<p><a href="https://help.niveshsahayak.in/privacy-policy/">Privacy policy</a> &middot; &copy; 2027 Nivesh Sahayak. All rights reserved.</p>
+<p>Designed &amp; Developed by: <a href="https://www.niveshsahayak.in/">Nivesh Sahayak</a></p>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "489c5d5c177c4e4886cd9419c1867b06"}'></script>
+<script defer src="https://assets.niveshsahayak.in/assets/credit.js"></script>
+</body>
+</html>
